@@ -2,6 +2,7 @@ package com.avicario.fasterelytras.neoforge;
 
 import com.avicario.fasterelytras.FasterElytras;
 import com.avicario.fasterelytras.command.FlightConfigCommand;
+import com.avicario.fasterelytras.neoforge.client.FasterElytrasNeoForgeClient;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;

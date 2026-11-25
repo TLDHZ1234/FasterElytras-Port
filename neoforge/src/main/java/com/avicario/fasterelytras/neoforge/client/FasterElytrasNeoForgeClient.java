@@ -18,7 +18,7 @@ public final class FasterElytrasNeoForgeClient {
         modEventBus.addListener(FasterElytrasNeoForgeClient::onRegisterGuiLayers);
         if (ModList.get().isLoaded("cloth_config")) {
             modContainer.registerExtensionPoint(IConfigScreenFactory.class,
-                    () -> (container, parent) -> ClothConfigIntegration.create(parent));
+                    (IConfigScreenFactory) (container, parent) -> ClothConfigIntegration.create(parent));
         }
     }
 
