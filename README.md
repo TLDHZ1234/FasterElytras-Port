@@ -73,3 +73,26 @@ Default Values
 - Max Height: 256.0
 - Show Speedometer: false
 - Enable Vertical: false
+
+Supported Loaders
+-----------------
+
+This repository builds the same mod for three platforms:
+
+- Fabric 1.21.1 (requires Fabric API, Cloth Config; Mod Menu recommended)
+- NeoForge 1.21.1 (requires Cloth Config)
+- Forge 1.20.1 (requires Cloth Config)
+
+The shared mod logic lives in `common/`, every loader module only contains its entry
+point and platform hooks.
+
+Building
+--------
+
+    ./gradlew build
+
+Or a single loader (this is what CI does):
+
+    ./gradlew -Pmodule=forge :forge:build
+    ./gradlew -Pmodule=fabric :fabric:build
+    ./gradlew -Pmodule=neoforge :neoforge:build

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "fasterelytras",
+  "version": "${version}",
+  "name": "FasterElytras",
+  "description": "Elytra flight speed driven by altitude, with optional speedometer HUD and config screen.",
+  "authors": [
+    "avicario"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/fasterelytras/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.avicario.fasterelytras.fabric.FasterElytrasFabric"
+    ],
+    "client": [
+      "com.avicario.fasterelytras.fabric.client.FasterElytrasFabricClient"
+    ],
+    "modmenu": [
+      "com.avicario.fasterelytras.fabric.client.FabricModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "fasterelytras.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "cloth-config": ">=15.0.0"
+  },
+  "suggests": {
+    "modmenu": ">=11.0.0"
+  }
+}
